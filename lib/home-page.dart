@@ -92,7 +92,7 @@ class Homepage extends StatelessWidget {
                     StoryPage(
                       ColorProfile: Colors.black,
                       Colorback: Colors.blue,
-                      name: "maxamed ali",
+                      name: "Axmed ali",
                     ),
                     const SizedBox(width: 10),
                     StoryPage(

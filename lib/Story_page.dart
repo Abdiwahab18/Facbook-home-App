@@ -15,8 +15,8 @@ class StoryPage extends StatelessWidget {
   Widget build(BuildContext context) {
     return
     Container(
-      width: 145,
-      height: 245,
+      width: 150,
+      height: 250,
       decoration: BoxDecoration(
         color: Colorback,
         borderRadius: BorderRadius.all(Radius.circular(20)),
